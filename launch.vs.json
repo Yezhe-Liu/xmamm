@@ -1,0 +1,109 @@
+{
+  "version": "0.2.1",
+  "defaults": {},
+  "configurations": [
+    {
+      "type": "default",
+      "project": "CMakeLists.txt",
+      "projectTarget": "lishuttle.exe (Bin\\lishuttle.exe)",
+      "name": "lishuttle.exe (Bin\\lishuttle.exe)"
+    },
+    {
+      "args": [
+        "-f",
+        "pl",
+        "-c",
+        "runtimeschema.xml"
+      ],
+      "type": "default",
+      "project": "CMakeLists.txt",
+      "projectTarget": "lishuttle.exe (Bin\\lishuttle.exe)",
+      "name": "lishuttle.exe with pl(Bin\\lishuttle.exe)"
+    },
+    {
+      "args": [
+        "-f",
+        "cali",
+        "-c",
+        "runtimeschema.xml"
+      ],
+      "type": "default",
+      "project": "CMakeLists.txt",
+      "projectTarget": "lishuttle.exe (Bin\\lishuttle.exe)",
+      "name": "lishuttle.exe with cali(Bin\\lishuttle.exe)"
+    },
+    {
+      "args": [
+        "-f",
+        "scene",
+        "-c",
+        "runtimeschema.xml"
+      ],
+      "type": "default",
+      "project": "CMakeLists.txt",
+      "projectTarget": "lishuttle.exe (Bin\\lishuttle.exe)",
+      "name": "lishuttle.exe with scene(Bin\\lishuttle.exe)"
+    },
+    {
+      "args": [
+        "-f",
+        "pred",
+        "-c",
+        "runtimeschema.xml"
+      ],
+      "type": "default",
+      "project": "CMakeLists.txt",
+      "projectTarget": "lishuttle.exe (Bin\\lishuttle.exe)",
+      "name": "lishuttle.exe with pred(Bin\\lishuttle.exe)"
+    },
+    {
+      "args": [
+        "-f",
+        "acp",
+        "-c",
+        "runtimeschema.xml"
+      ],
+      "type": "default",
+      "project": "CMakeLists.txt",
+      "projectTarget": "lishuttle.exe (Bin\\lishuttle.exe)",
+      "name": "lishuttle.exe with acp(Bin\\lishuttle.exe)"
+    },
+    {
+      "args": [
+        "-f",
+        "commsensing",
+        "-t",
+        "0",
+        "-c",
+        "runtimeschema.xml"
+      ],
+      "type": "default",
+      "project": "CMakeLists.txt",
+      "projectTarget": "lishuttle.exe (Bin\\lishuttle.exe)",
+      "name": "lishuttle.exe with commsensing(Bin\\lishuttle.exe)"
+    },
+    {
+      "type": "cppgdb",
+      "name": "lishuttle (安装)",
+      "project": "CMakeLists.txt",
+      "projectTarget": "lishuttle (安装)",
+      "comment": "了解如何配置远程调试。有关详细信息，请参阅 http://aka.ms/vslinuxdebug",
+      "debuggerConfiguration": "gdb",
+      "MIMode": "gdb",
+      "args": [],
+      "env": {}
+    },
+    {
+      "type": "default",
+      "project": "CMakeLists.txt",
+      "projectTarget": "lishuttle.exe (安装) (Bin\\lishuttle.exe)",
+      "name": "lishuttle.exe (安装) (Bin\\lishuttle.exe)"
+    },
+    {
+      "type": "default",
+      "project": "CMakeLists.txt",
+      "projectTarget": "lishuttle.exe (安装)",
+      "name": "lishuttle.exe (安装)"
+    }
+  ]
+}
